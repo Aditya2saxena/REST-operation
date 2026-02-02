@@ -1,0 +1,46 @@
+body {
+  font-family: Georgia, serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f2f2f2;
+}
+
+.title {
+  color: maroon;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.post {
+  background-color: #fde8c8;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+}
+
+.username {
+  font-weight: bold;
+  margin: 0;
+}
+
+.content {
+  margin: 8px 0;
+}
+
+.detail-link {
+  color: blue;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+.detail-link:hover {
+  color: red;
+}
+
+.create-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: blue;
+  text-decoration: underline;
+  font-size: 16px;
+}
